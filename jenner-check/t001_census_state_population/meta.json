@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_census_state_population",
+  "source_file": "1. Census.sas",
+  "source_blob_sha": "adae44075ff30c25cdf9c07e43df05c7d9c28ae7",
+  "source_commit": "ffb4cd23dfd747f4a417f4441a7cbfb5c2ee666a",
+  "notes": "read the census CSV and total population by state; the download and CAS session lines are replaced by 54 sample rows written to a temp file"
+}
